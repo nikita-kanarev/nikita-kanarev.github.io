@@ -27,7 +27,7 @@
   РЕГУЛИРОВКА ИЗ WEBFLOW. Переменные (Variables) — CSS custom properties на :root:
     --fx-menu-blur   размытие фона            (Size, по умолчанию 14px; 0 — без размытия)
     --fx-menu-dim    затемнение фона          (Color с прозрачностью, по умолчанию rgba(0,0,0,.25))
-    --fx-menu-tile   цвет плашки в покое      (Color, по умолчанию #f2f1ec)
+    --fx-menu-tile   цвет плашки в покое      (Color, по умолчанию #fff)
     --fx-menu-ink    цвет текста плашки       (Color, по умолчанию #1a1a1a)
 
   ПОДКЛЮЧЕНИЕ. Один тег в Site settings → Custom code → Footer (или Embed в
@@ -63,7 +63,7 @@
     ".fxm-stack{display:flex;flex-direction:column;gap:20px;min-width:0}",
     ".fxm-fam{display:flex;flex-direction:column;gap:6px}",
     ".fxm-card{display:flex;flex-direction:column;position:relative;height:var(--h,52px);overflow:hidden;border-radius:4px;",
-    "  background:var(--fx-menu-tile,#f2f1ec);color:var(--fx-menu-ink,#1a1a1a);text-decoration:none;",
+    "  background:var(--fx-menu-tile,#fff);color:var(--fx-menu-ink,#1a1a1a);text-decoration:none;",
     "  transition:height .45s cubic-bezier(.2,.75,.15,1),background-color .25s,color .25s}",
     ".fxm-card:hover,.fxm-card:focus{color:var(--fx-menu-ink,#1a1a1a);text-decoration:none}",
     ".fxm-t{display:block;flex:none;line-height:1;padding:.32em .4em .38em;white-space:nowrap;overflow:hidden;font-size:clamp(28px,3vw,46px);font-weight:400;transition:font-variation-settings .45s}",
